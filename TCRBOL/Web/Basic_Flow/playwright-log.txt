@@ -1,0 +1,323 @@
+{"level":30,"time":"2025-08-19T03:12:11.428Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Listening on 127.0.0.1:56561"}
+(node:39230) DeprecationWarning: Calling start() is no longer necessary. It can be safely omitted.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+================= Original suppressed error =================
+Error: Browser has been closed.
+    at PlaywrightState.getActiveBrowser (/home/tleuser/robot-env/lib/python3.12/site-packages/Browser/wrapper/index.js:12227:15)
+    at PlaywrightServer.getActiveBrowser (/home/tleuser/robot-env/lib/python3.12/site-packages/Browser/wrapper/index.js:13124:59)
+    at PlaywrightServer.setTimeout (/home/tleuser/robot-env/lib/python3.12/site-packages/Browser/wrapper/index.js:13372:57)
+    at Object.onReceiveHalfClose (/home/tleuser/robot-env/lib/python3.12/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1461:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tleuser/robot-env/lib/python3.12/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:575:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tleuser/robot-env/lib/python3.12/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:615:14)
+    at ServerHttp2Stream.<anonymous> (/home/tleuser/robot-env/lib/python3.12/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:382:18)
+    at ServerHttp2Stream.emit (node:events:529:35)
+    at endReadableNT (node:internal/streams/readable:1400:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+{"level":30,"time":"2025-08-19T03:12:11.571Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2025-08-19T03:12:11.843Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Adding browser to stack: chromium, version: 139.0.7258.5"}
+{"level":30,"time":"2025-08-19T03:12:11.844Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method newBrowser"}
+{"level":30,"time":"2025-08-19T03:12:11.843Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2025-08-19T03:12:11.850Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method newContext"}
+{"level":30,"time":"2025-08-19T03:12:11.850Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"height\":1000,\"width\":1900}}"}
+{"level":30,"time":"2025-08-19T03:12:11.850Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@96a03e32a29311b8579d3638f60f1ce2\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=81faebfb-08dd-42af-82dd-ad196f9ee17c\"}"}
+{"level":30,"time":"2025-08-19T03:12:11.850Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Trace file: "}
+{"level":30,"time":"2025-08-19T03:12:11.863Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Setting default timeout for context context=87bbf5b3-40ac-431d-a0f5-5ce53a9a0608 to 90000"}
+{"level":30,"time":"2025-08-19T03:12:11.863Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method newContext"}
+{"level":30,"time":"2025-08-19T03:12:11.863Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Changed active context: context=87bbf5b3-40ac-431d-a0f5-5ce53a9a0608"}
+{"level":30,"time":"2025-08-19T03:12:11.870Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method newPage"}
+{"level":30,"time":"2025-08-19T03:12:11.870Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@96a03e32a29311b8579d3638f60f1ce2\"},\"headless\":false,\"_contextStack\":[{\"id\":\"context=87bbf5b3-40ac-431d-a0f5-5ce53a9a0608\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@1b41eefb96d587067fff7c560f6cae8e\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"height\":1000,\"width\":1900}},\"traceFile\":\"\"}],\"id\":\"browser=81faebfb-08dd-42af-82dd-ad196f9ee17c\"}"}
+{"level":30,"time":"2025-08-19T03:12:11.985Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Video path: undefined"}
+{"level":30,"time":"2025-08-19T03:12:11.986Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Changed active page"}
+{"level":30,"time":"2025-08-19T03:12:15.527Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method newPage"}
+{"level":30,"time":"2025-08-19T03:12:15.539Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method typeText"}
+{"level":30,"time":"2025-08-19T03:12:15.541Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //ion-input[@label=\"รหัสผู้ใช้งาน\"]//input in page."}
+{"level":30,"time":"2025-08-19T03:12:15.622Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method typeText"}
+{"level":30,"time":"2025-08-19T03:12:15.626Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method typeText"}
+{"level":30,"time":"2025-08-19T03:12:15.626Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //ion-input[@label=\"รหัสผ่าน\"]//input in page."}
+{"level":30,"time":"2025-08-19T03:12:15.659Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method typeText"}
+{"level":30,"time":"2025-08-19T03:12:15.666Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-19T03:12:15.666Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //button[contains(text(),\"เข้าสู่ระบบ\")] in page."}
+{"level":30,"time":"2025-08-19T03:12:15.717Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method click"}
+{"level":30,"time":"2025-08-19T03:12:15.723Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-19T03:12:15.723Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //button[contains(text(),\"สร้างผู้มุ่งหวัง\")] in page."}
+{"level":30,"time":"2025-08-19T03:12:19.721Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method click"}
+{"level":30,"time":"2025-08-19T03:12:19.727Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-19T03:12:19.728Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //app-quotation//label[contains(text(),\"คำนำหน้า\")]/following-sibling::div//input in page."}
+{"level":30,"time":"2025-08-19T03:12:21.294Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method click"}
+{"level":30,"time":"2025-08-19T03:12:21.299Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method typeText"}
+{"level":30,"time":"2025-08-19T03:12:21.299Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //app-quotation//label[contains(text(),\"คำนำหน้า\")]/following-sibling::div//input in page."}
+{"level":30,"time":"2025-08-19T03:12:21.346Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method typeText"}
+{"level":30,"time":"2025-08-19T03:12:21.352Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-19T03:12:21.352Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //*[@id=\"suggestions\"]//*[text()=\"นาย\"] in page."}
+{"level":30,"time":"2025-08-19T03:12:21.415Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method click"}
+{"level":30,"time":"2025-08-19T03:12:21.421Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method typeText"}
+{"level":30,"time":"2025-08-19T03:12:21.421Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //app-quotation//input[@formcontrolname=\"firstname\"] in page."}
+{"level":30,"time":"2025-08-19T03:12:21.458Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method typeText"}
+{"level":30,"time":"2025-08-19T03:12:21.463Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method typeText"}
+{"level":30,"time":"2025-08-19T03:12:21.463Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //app-quotation//input[@formcontrolname=\"lastname\"] in page."}
+{"level":30,"time":"2025-08-19T03:12:21.494Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method typeText"}
+{"level":30,"time":"2025-08-19T03:12:21.503Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-19T03:12:21.503Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //app-quotation//input[@formcontrolname=\"dateOfBirth\"] in page."}
+{"level":30,"time":"2025-08-19T03:12:21.606Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method click"}
+{"level":30,"time":"2025-08-19T03:12:22.631Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.650Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.658Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.696Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.703Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.705Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.713Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.715Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.719Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.721Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.726Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.728Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.733Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.735Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.739Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.741Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.746Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.748Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.752Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.754Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.759Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.760Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.765Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.766Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.771Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.773Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.777Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.779Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.783Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.785Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.789Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.791Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.795Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.796Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.801Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.803Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.807Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.809Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.813Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.815Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.819Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.821Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.825Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.827Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.831Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.832Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.836Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.838Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.842Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.844Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.848Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.850Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.854Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.856Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.860Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.861Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.866Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.867Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.871Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.873Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.877Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.879Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.883Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.885Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.889Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.890Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.895Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.896Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.900Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.902Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.906Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.907Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.912Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.913Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.918Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.919Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.924Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.925Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.929Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.931Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.935Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.937Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.941Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.942Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.947Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.948Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.952Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.954Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.958Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.960Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.964Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.965Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.970Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.971Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.975Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.977Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.981Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.983Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.987Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.988Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.992Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.994Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:22.998Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.000Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.004Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.006Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.010Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.012Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.016Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.017Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.022Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.023Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.027Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.029Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.033Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.035Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.039Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.040Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.045Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.046Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.051Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.053Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.057Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.059Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.063Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.064Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.069Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.070Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.074Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.076Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.080Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.082Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.086Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.088Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.092Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.094Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.098Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.100Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.104Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.106Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.110Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.112Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.116Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:23.118Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:24.132Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:24.139Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:25.154Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:25.160Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:26.184Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:26.193Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:27.713Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:27.718Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:28.727Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-19T03:12:28.727Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //ion-datetime[@id=\"datetimeQuotation\"]//ion-button[text()=\"ตกลง\"] in page."}
+{"level":30,"time":"2025-08-19T03:12:28.839Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method click"}
+{"level":30,"time":"2025-08-19T03:12:30.843Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method typeText"}
+{"level":30,"time":"2025-08-19T03:12:30.843Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //*[@formcontrolname=\"phoneNumber\"] in page."}
+{"level":30,"time":"2025-08-19T03:12:30.911Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method typeText"}
+{"level":30,"time":"2025-08-19T03:12:30.919Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-19T03:12:30.920Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //*[@id=\"quotation.refCode\"]//ion-checkbox[text()=\"ไม่มี\"] in page."}
+{"level":30,"time":"2025-08-19T03:12:30.970Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method click"}
+{"level":30,"time":"2025-08-19T03:12:30.977Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-19T03:12:30.977Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //ion-fab-button[contains(text(),\"ถัดไป\")] in page."}
+{"level":30,"time":"2025-08-19T03:12:31.037Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method click"}
+{"level":30,"time":"2025-08-19T03:12:38.050Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method typeText"}
+{"level":30,"time":"2025-08-19T03:12:38.050Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //app-plancode//label[contains(text(),\"อาชีพ\")]//following-sibling::app-autocomplete//textarea in page."}
+{"level":30,"time":"2025-08-19T03:12:38.260Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method typeText"}
+{"level":30,"time":"2025-08-19T03:12:38.266Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-19T03:12:38.267Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //div[@class=\"ddl-autocomplete\"]//label[text()=\"กรรมกร / ก่อสร้างทั่วไป\"] in page."}
+{"level":30,"time":"2025-08-19T03:12:38.309Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method click"}
+{"level":30,"time":"2025-08-19T03:12:38.314Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-19T03:12:38.314Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //app-plancode//button[@id=\"quotation.planList.ol.display\"]//ion-checkbox in page."}
+{"level":30,"time":"2025-08-19T03:12:38.382Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method click"}
+{"level":30,"time":"2025-08-19T03:12:38.386Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method typeText"}
+{"level":30,"time":"2025-08-19T03:12:38.386Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //app-plancode//label[contains(text(),\"แบบประกัน\")]//following-sibling::app-autocomplete//textarea in page."}
+{"level":30,"time":"2025-08-19T03:12:41.809Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method typeText"}
+{"level":30,"time":"2025-08-19T03:12:41.814Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-19T03:12:41.814Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //div[@class=\"ddl-autocomplete\"]//label[contains(text(),\"GI49\")] in page."}
+{"level":30,"time":"2025-08-19T03:12:41.870Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method click"}
+{"level":30,"time":"2025-08-19T03:12:41.874Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-19T03:12:41.874Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //ion-fab-button[contains(text(),\"ถัดไป\")] in page."}
+{"level":30,"time":"2025-08-19T03:12:42.185Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method click"}
+{"level":30,"time":"2025-08-19T03:12:47.200Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-19T03:12:47.200Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //app-plan-detail//input[@id=\"calType1\"] in page."}
+{"level":30,"time":"2025-08-19T03:12:47.270Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method click"}
+{"level":30,"time":"2025-08-19T03:12:47.273Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method typeText"}
+{"level":30,"time":"2025-08-19T03:12:47.274Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //*[@formcontrolname=\"premium\"] in page."}
+{"level":30,"time":"2025-08-19T03:12:47.347Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method typeText"}
+{"level":30,"time":"2025-08-19T03:12:47.351Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-19T03:12:47.351Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //button[contains(text(),\"คำนวณ\")] in page."}
+{"level":30,"time":"2025-08-19T03:12:47.404Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method click"}
+{"level":30,"time":"2025-08-19T03:12:47.410Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-19T03:12:47.410Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //ion-fab-button[contains(text(),\"ถัดไป\")] in page."}
+{"level":30,"time":"2025-08-19T03:12:48.402Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method click"}
+{"level":30,"time":"2025-08-19T03:12:53.411Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-19T03:12:53.411Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //ion-fab-button[contains(text(),\"ถัดไป\")] in page."}
+{"level":30,"time":"2025-08-19T03:12:53.452Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method click"}
+{"level":30,"time":"2025-08-19T03:12:59.470Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:59.482Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-08-19T03:12:59.488Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-19T03:12:59.488Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //ion-fab-button[@id=\"quotation.email\"] in page."}
+{"level":30,"time":"2025-08-19T03:13:04.751Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method click"}
+{"level":30,"time":"2025-08-19T03:13:04.755Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method typeText"}
+{"level":30,"time":"2025-08-19T03:13:04.755Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //input[@id=\"inputPDFEmail\"] in page."}
+{"level":30,"time":"2025-08-19T03:13:05.020Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method typeText"}
+{"level":30,"time":"2025-08-19T03:13:05.029Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-19T03:13:05.030Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //button[@id=\"btnRequestOtp\"] in page."}
+{"level":30,"time":"2025-08-19T03:13:05.119Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method click"}
+{"level":30,"time":"2025-08-19T03:13:07.658Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method typeText"}
+{"level":30,"time":"2025-08-19T03:13:07.658Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //input[@id=\"inputPDFOTP\"] in page."}
+{"level":30,"time":"2025-08-19T03:13:07.752Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method typeText"}
+{"level":30,"time":"2025-08-19T03:13:07.759Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-19T03:13:07.760Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //button[@id=\"btnConfirmOtp\"] in page."}
+{"level":30,"time":"2025-08-19T03:13:07.837Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method click"}
+{"level":30,"time":"2025-08-19T03:13:07.842Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-19T03:13:07.842Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Strict mode is enabled, find Locator with //button[@id=\"btnSendEmail\"] in page."}
+{"level":30,"time":"2025-08-19T03:14:37.894Z","pid":39230,"hoslocator.click: Timeout 90000ms exceeded.
+Call log:
+[2m  - waiting for locator('//button[@id="btnSendEmail"]')[22m
+[2m    - locator resolved to <button disabled id="btnSendEmail" _ngcontent-ng-c1819410746="" class="btn btn-theme btn-sm col-3">ส่งอีเมล</button>[22m
+[2m  - attempting click action[22m
+[2m    2 × waiting for element to be visible, enabled and stable[22m
+[2m      - element is not enabled[22m
+[2m    - retrying click action[22m
+[2m    - waiting 20ms[22m
+[2m    2 × waiting for element to be visible, enabled and stable[22m
+[2m      - element is not enabled[22m
+[2m    - retrying click action[22m
+[2m      - waiting 100ms[22m
+[2m    174 × waiting for element to be visible, enabled and stable[22m
+[2m        - element is not enabled[22m
+[2m      - retrying click action[22m
+[2m        - waiting 500ms[22m
+
+    at internalClick (/home/tleuser/robot-env/lib/python3.12/site-packages/Browser/wrapper/index.js:11893:19)
+    at async click (/home/tleuser/robot-env/lib/python3.12/site-packages/Browser/wrapper/index.js:11874:18)
+    at async PlaywrightServer.click (/home/tleuser/robot-env/lib/python3.12/site-packages/Browser/wrapper/index.js:13137:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2025-08-19T03:14:37.899Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2025-08-19T03:14:37.899Z","pid":39230,"hostname":"tleuser-Latitude-3410","Take screenshot with options: ":{"path":"/home/tleuser/robot-framwork/non-agent/work/E-Selling/TCRBOL/Web/Basic_Flow/browser/screenshot/fail-screenshot-1.png","fileType":"png","fullPage":false,"timeout":90000,"omitBackground":false}}
+{"level":30,"time":"2025-08-19T03:14:38.104Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2025-08-19T03:14:38.112Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-19T03:14:38.116Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-19T03:14:38.120Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-19T03:14:38.122Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-19T03:14:38.124Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-19T03:14:38.127Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-19T03:14:38.130Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-19T03:14:38.131Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-19T03:14:38.133Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Changed active context: context=87bbf5b3-40ac-431d-a0f5-5ce53a9a0608"}
+{"level":30,"time":"2025-08-19T03:14:38.134Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Changing current active page: page=0507dff1-12d6-4e2b-8852-9d5ee50e338f"}
+{"level":30,"time":"2025-08-19T03:14:38.134Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Changed active page"}
+{"level":30,"time":"2025-08-19T03:14:38.136Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method closeContext"}
+{"level":30,"time":"2025-08-19T03:14:38.153Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Removed page=0cb60440-182c-409e-8e52-3413b091b5cc from context=87bbf5b3-40ac-431d-a0f5-5ce53a9a0608 page stack"}
+{"level":30,"time":"2025-08-19T03:14:38.172Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method closeContext"}
+{"level":30,"time":"2025-08-19T03:14:38.178Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-19T03:14:38.178Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-19T03:14:38.253Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2025-08-19T03:14:38.325Z","pid":39230,"hostname":"tleuser-Latitude-3410","msg":"End of node method closeAllBrowsers"}

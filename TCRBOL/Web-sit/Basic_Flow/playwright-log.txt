@@ -1,0 +1,1007 @@
+{"level":30,"time":"2025-07-04T06:21:19.151Z","pid":26515,"hostname":"linux","msg":"Listening on 36729"}
+(node:26515) DeprecationWarning: Calling start() is no longer necessary. It can be safely omitted.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+{"level":30,"time":"2025-07-04T06:21:19.214Z","pid":26515,"hostname":"linux","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-07-04T06:21:19.215Z","pid":26515,"hostname":"linux","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-07-04T06:21:19.224Z","pid":26515,"hostname":"linux","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-07-04T06:21:19.224Z","pid":26515,"hostname":"linux","msg":"End of node method getBrowserCatalog"}
+================= Original suppressed error =================
+Error: Browser has been closed.
+    at PlaywrightState.getActiveBrowser (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:10748:15)
+    at PlaywrightServer.getActiveBrowser (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11364:59)
+    at PlaywrightServer.setTimeout (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11603:57)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+{"level":30,"time":"2025-07-04T06:21:19.256Z","pid":26515,"hostname":"linux","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2025-07-04T06:21:19.659Z","pid":26515,"hostname":"linux","msg":"Adding browser to stack: chromium, version: 129.0.6668.29"}
+{"level":30,"time":"2025-07-04T06:21:19.661Z","pid":26515,"hostname":"linux","msg":"End of node method newBrowser"}
+{"level":30,"time":"2025-07-04T06:21:19.661Z","pid":26515,"hostname":"linux","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2025-07-04T06:21:19.676Z","pid":26515,"hostname":"linux","msg":"Start of node method newContext"}
+{"level":30,"time":"2025-07-04T06:21:19.676Z","pid":26515,"hostname":"linux","msg":"currentBrowser: [object Object]"}
+{"level":30,"time":"2025-07-04T06:21:19.676Z","pid":26515,"hostname":"linux","msg":"Trace file: "}
+{"level":30,"time":"2025-07-04T06:21:19.702Z","pid":26515,"hostname":"linux","msg":"Changed active context"}
+{"level":30,"time":"2025-07-04T06:21:19.703Z","pid":26515,"hostname":"linux","msg":"End of node method newContext"}
+{"level":30,"time":"2025-07-04T06:21:19.722Z","pid":26515,"hostname":"linux","msg":"Start of node method newPage"}
+{"level":30,"time":"2025-07-04T06:21:19.722Z","pid":26515,"hostname":"linux","msg":"currentBrowser: [object Object]"}
+{"level":30,"time":"2025-07-04T06:21:20.463Z","pid":26515,"hostname":"linux","msg":"Video path: undefined"}
+{"level":30,"time":"2025-07-04T06:21:20.464Z","pid":26515,"hostname":"linux","msg":"Changed active page"}
+{"level":30,"time":"2025-07-04T06:21:22.294Z","pid":26515,"hostname":"linux","msg":"End of node method newPage"}
+{"level":30,"time":"2025-07-04T06:21:22.322Z","pid":26515,"hostname":"linux","msg":"Start of node method typeText"}
+{"level":30,"time":"2025-07-04T06:21:22.323Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //ion-input[@label=\"รหัสผู้ใช้งาน\"]//input in page."}
+{"level":30,"time":"2025-07-04T06:21:22.665Z","pid":26515,"hostname":"linux","msg":"End of node method typeText"}
+{"level":30,"time":"2025-07-04T06:21:22.681Z","pid":26515,"hostname":"linux","msg":"Start of node method typeText"}
+{"level":30,"time":"2025-07-04T06:21:22.681Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //ion-input[@label=\"รหัสผ่าน\"]//input in page."}
+{"level":30,"time":"2025-07-04T06:21:22.839Z","pid":26515,"hostname":"linux","msg":"End of node method typeText"}
+{"level":30,"time":"2025-07-04T06:21:22.855Z","pid":26515,"hostname":"linux","msg":"Start of node method click"}
+{"level":30,"time":"2025-07-04T06:21:22.856Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //button[contains(text(),\"เข้าสู่ระบบ\")] in page."}
+{"level":30,"time":"2025-07-04T06:21:23.044Z","pid":26515,"hostname":"linux","msg":"End of node method click"}
+{"level":30,"time":"2025-07-04T06:21:23.082Z","pid":26515,"hostname":"linux","msg":"Start of node method click"}
+{"level":30,"time":"2025-07-04T06:21:23.083Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //button[contains(text(),\"สร้างผู้มุ่งหวัง\")] in page."}
+{"level":30,"time":"2025-07-04T06:21:28.795Z","pid":26515,"hostname":"linux","msg":"End of node method click"}
+{"level":30,"time":"2025-07-04T06:21:28.821Z","pid":26515,"hostname":"linux","msg":"Start of node method click"}
+{"level":30,"time":"2025-07-04T06:21:28.821Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //app-quotation//label[contains(text(),\"คำนำหน้า\")]/following-sibling::div//input in page."}
+{"level":30,"time":"2025-07-04T06:21:31.082Z","pid":26515,"hostname":"linux","msg":"End of node method click"}
+{"level":30,"time":"2025-07-04T06:21:31.093Z","pid":26515,"hostname":"linux","msg":"Start of node method typeText"}
+{"level":30,"time":"2025-07-04T06:21:31.093Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //app-quotation//label[contains(text(),\"คำนำหน้า\")]/following-sibling::div//input in page."}
+{"level":30,"time":"2025-07-04T06:21:31.181Z","pid":26515,"hostname":"linux","msg":"End of node method typeText"}
+{"level":30,"time":"2025-07-04T06:21:31.192Z","pid":26515,"hostname":"linux","msg":"Start of node method click"}
+{"level":30,"time":"2025-07-04T06:21:31.192Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //*[@id=\"suggestions\"]//*[text()=\"นาย\"] in page."}
+{"level":30,"time":"2025-07-04T06:21:31.348Z","pid":26515,"hostname":"linux","msg":"End of node method click"}
+{"level":30,"time":"2025-07-04T06:21:31.359Z","pid":26515,"hostname":"linux","msg":"Start of node method typeText"}
+{"level":30,"time":"2025-07-04T06:21:31.359Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //app-quotation//input[@formcontrolname=\"firstname\"] in page."}
+{"level":30,"time":"2025-07-04T06:21:31.476Z","pid":26515,"hostname":"linux","msg":"End of node method typeText"}
+{"level":30,"time":"2025-07-04T06:21:31.494Z","pid":26515,"hostname":"linux","msg":"Start of node method typeText"}
+{"level":30,"time":"2025-07-04T06:21:31.494Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //app-quotation//input[@formcontrolname=\"lastname\"] in page."}
+{"level":30,"time":"2025-07-04T06:21:31.640Z","pid":26515,"hostname":"linux","msg":"End of node method typeText"}
+{"level":30,"time":"2025-07-04T06:21:31.662Z","pid":26515,"hostname":"linux","msg":"Start of node method click"}
+{"level":30,"time":"2025-07-04T06:21:31.663Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //app-quotation//input[@formcontrolname=\"dateOfBirth\"] in page."}
+{"level":30,"time":"2025-07-04T06:21:32.042Z","pid":26515,"hostname":"linux","msg":"End of node method click"}
+{"level":30,"time":"2025-07-04T06:21:33.081Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.114Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.141Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.303Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.316Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.322Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.336Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.342Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.356Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.360Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.374Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.378Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.391Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.394Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.407Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.410Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.424Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.427Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.440Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.443Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.455Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.459Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.471Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.474Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.488Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.491Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.504Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.507Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.520Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.523Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.536Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.540Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.551Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.556Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.567Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.572Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.583Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.588Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.599Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.604Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.615Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.619Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.630Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.633Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.646Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.649Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.661Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.664Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.677Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.680Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.692Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.696Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.709Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.712Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.724Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.727Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.740Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.743Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.755Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.758Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.770Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.774Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.784Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.789Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.799Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.805Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.815Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.820Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.831Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.834Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.847Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.850Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.863Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.866Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.879Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.881Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.894Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.897Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.910Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.913Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.926Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.929Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.942Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.945Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.958Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.961Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.973Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.976Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.988Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:33.991Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.002Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.006Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.017Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.021Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.032Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.037Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.048Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.051Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.064Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.067Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.079Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.083Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.095Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.098Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.112Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.115Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.127Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.130Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.143Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.145Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.160Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.163Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.176Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.179Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.192Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.195Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.208Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.211Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.223Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.226Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.239Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.241Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.254Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.257Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.269Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.273Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.283Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.288Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.299Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.304Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.314Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.318Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.330Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.333Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.347Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.352Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.366Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.371Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.385Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.391Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.405Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.409Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.423Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:34.426Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:35.462Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:35.487Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:36.530Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:36.552Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:37.591Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:37.612Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:39.158Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:39.177Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:40.195Z","pid":26515,"hostname":"linux","msg":"Start of node method click"}
+{"level":30,"time":"2025-07-04T06:21:40.196Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //ion-datetime[@id=\"datetimeQuotation\"]//ion-button[text()=\"ตกลง\"] in page."}
+{"level":30,"time":"2025-07-04T06:21:40.782Z","pid":26515,"hostname":"linux","msg":"End of node method click"}
+{"level":30,"time":"2025-07-04T06:21:42.800Z","pid":26515,"hostname":"linux","msg":"Start of node method typeText"}
+{"level":30,"time":"2025-07-04T06:21:42.801Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //*[@formcontrolname=\"phoneNumber\"] in page."}
+{"level":30,"time":"2025-07-04T06:21:43.182Z","pid":26515,"hostname":"linux","msg":"End of node method typeText"}
+{"level":30,"time":"2025-07-04T06:21:43.212Z","pid":26515,"hostname":"linux","msg":"Start of node method click"}
+{"level":30,"time":"2025-07-04T06:21:43.212Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //*[@id=\"quotation.refCode\"]//ion-checkbox[text()=\"ไม่มี\"] in page."}
+{"level":30,"time":"2025-07-04T06:21:43.446Z","pid":26515,"hostname":"linux","msg":"End of node method click"}
+{"level":30,"time":"2025-07-04T06:21:43.478Z","pid":26515,"hostname":"linux","msg":"Start of node method click"}
+{"level":30,"time":"2025-07-04T06:21:43.478Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //ion-fab-button[contains(text(),\"ถัดไป\")] in page."}
+{"level":30,"time":"2025-07-04T06:21:43.671Z","pid":26515,"hostname":"linux","msg":"End of node method click"}
+{"level":30,"time":"2025-07-04T06:21:43.691Z","pid":26515,"hostname":"linux","msg":"Start of node method typeText"}
+{"level":30,"time":"2025-07-04T06:21:43.691Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //app-plancode//label[contains(text(),\"อาชีพ\")]//following-sibling::app-autocomplete//textarea in page."}
+{"level":30,"time":"2025-07-04T06:21:45.308Z","pid":26515,"hostname":"linux","msg":"End of node method typeText"}
+{"level":30,"time":"2025-07-04T06:21:45.325Z","pid":26515,"hostname":"linux","msg":"Start of node method click"}
+{"level":30,"time":"2025-07-04T06:21:45.325Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //div[@class=\"ddl-autocomplete\"]//label[contains(text(),\"กรรมกร / ก่อสร้างทั่วไป\")] in page."}
+{"level":30,"time":"2025-07-04T06:21:45.492Z","pid":26515,"hostname":"linux","msg":"End of node method click"}
+{"level":30,"time":"2025-07-04T06:21:45.518Z","pid":26515,"hostname":"linux","msg":"Start of node method click"}
+{"level":30,"time":"2025-07-04T06:21:45.518Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //app-plancode//button[@id=\"quotation.planList.ol.display\"]//ion-checkbox in page."}
+{"level":30,"time":"2025-07-04T06:21:45.746Z","pid":26515,"hostname":"linux","msg":"End of node method click"}
+{"level":30,"time":"2025-07-04T06:21:45.762Z","pid":26515,"hostname":"linux","msg":"Start of node method typeText"}
+{"level":30,"time":"2025-07-04T06:21:45.762Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //app-plancode//label[contains(text(),\"แบบประกัน\")]//following-sibling::app-autocomplete//textarea in page."}
+{"level":30,"time":"2025-07-04T06:21:47.020Z","pid":26515,"hostname":"linux","msg":"End of node method typeText"}
+{"level":30,"time":"2025-07-04T06:21:47.038Z","pid":26515,"hostname":"linux","msg":"Start of node method click"}
+{"level":30,"time":"2025-07-04T06:21:47.038Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //div[@class=\"ddl-autocomplete\"]//label[contains(text(),\"GA22\")] in page."}
+{"level":30,"time":"2025-07-04T06:21:47.194Z","pid":26515,"hostname":"linux","msg":"End of node method click"}
+{"level":30,"time":"2025-07-04T06:21:47.209Z","pid":26515,"hostname":"linux","msg":"Start of node method click"}
+{"level":30,"time":"2025-07-04T06:21:47.209Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //ion-fab-button[contains(text(),\"ถัดไป\")] in page."}
+{"level":30,"time":"2025-07-04T06:21:47.846Z","pid":26515,"hostname":"linux","msg":"End of node method click"}
+{"level":30,"time":"2025-07-04T06:21:47.865Z","pid":26515,"hostname":"linux","msg":"Start of node method click"}
+{"level":30,"time":"2025-07-04T06:21:47.865Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //app-plan-detail//input[@id=\"calType1\"] in page."}
+{"level":30,"time":"2025-07-04T06:21:48.962Z","pid":26515,"hostname":"linux","msg":"End of node method click"}
+{"level":30,"time":"2025-07-04T06:21:48.977Z","pid":26515,"hostname":"linux","msg":"Start of node method typeText"}
+{"level":30,"time":"2025-07-04T06:21:48.977Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //*[@formcontrolname=\"premium\"] in page."}
+{"level":30,"time":"2025-07-04T06:21:49.379Z","pid":26515,"hostname":"linux","msg":"End of node method typeText"}
+{"level":30,"time":"2025-07-04T06:21:49.397Z","pid":26515,"hostname":"linux","msg":"Start of node method click"}
+{"level":30,"time":"2025-07-04T06:21:49.400Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //button[contains(text(),\"คำนวณ\")] in page."}
+{"level":30,"time":"2025-07-04T06:21:49.576Z","pid":26515,"hostname":"linux","msg":"End of node method click"}
+{"level":30,"time":"2025-07-04T06:21:49.598Z","pid":26515,"hostname":"linux","msg":"Start of node method click"}
+{"level":30,"time":"2025-07-04T06:21:49.598Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //ion-fab-button[contains(text(),\"ถัดไป\")] in page."}
+{"level":30,"time":"2025-07-04T06:21:50.791Z","pid":26515,"hostname":"linux","msg":"End of node method click"}
+{"level":30,"time":"2025-07-04T06:21:50.814Z","pid":26515,"hostname":"linux","msg":"Start of node method click"}
+{"level":30,"time":"2025-07-04T06:21:50.814Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //ion-fab-button[contains(text(),\"ถัดไป\")] in page."}
+{"level":30,"time":"2025-07-04T06:21:51.315Z","pid":26515,"hostname":"linux","msg":"End of node method click"}
+{"level":30,"time":"2025-07-04T06:21:52.379Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:52.441Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:21:52.464Z","pid":26515,"hostname":"linux","msg":"Start of node method click"}
+{"level":30,"time":"2025-07-04T06:21:52.464Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //ion-fab-button[contains(text(),\"สร้างใบคำขอ\")] in page."}
+{"level":30,"time":"2025-07-04T06:21:58.049Z","pid":26515,"hostname":"linux","msg":"End of node method click"}
+{"level":30,"time":"2025-07-04T06:22:02.068Z","pid":26515,"hostname":"linux","msg":"Start of node method click"}
+{"level":30,"time":"2025-07-04T06:22:02.069Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //app-step-form-application-main//div[@id=\"application.general.display\"]//button in page."}
+{"level":30,"time":"2025-07-04T06:22:02.351Z","pid":26515,"hostname":"linux","msg":"End of node method click"}
+{"level":30,"time":"2025-07-04T06:22:02.368Z","pid":26515,"hostname":"linux","msg":"Start of node method typeText"}
+{"level":30,"time":"2025-07-04T06:22:02.368Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //input[@formcontrolname=\"heigh\"] in page."}
+{"level":30,"time":"2025-07-04T06:22:02.528Z","pid":26515,"hostname":"linux","msg":"End of node method typeText"}
+{"level":30,"time":"2025-07-04T06:22:02.540Z","pid":26515,"hostname":"linux","msg":"Start of node method typeText"}
+{"level":30,"time":"2025-07-04T06:22:02.540Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //input[@formcontrolname=\"weigh\"] in page."}
+{"level":30,"time":"2025-07-04T06:22:02.689Z","pid":26515,"hostname":"linux","msg":"End of node method typeText"}
+{"level":30,"time":"2025-07-04T06:22:02.713Z","pid":26515,"hostname":"linux","msg":"Start of node method click"}
+{"level":30,"time":"2025-07-04T06:22:02.713Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //app-general-section-1//ion-checkbox[@formcontrolname=\"single\"] in page."}
+{"level":30,"time":"2025-07-04T06:22:02.888Z","pid":26515,"hostname":"linux","msg":"End of node method click"}
+{"level":30,"time":"2025-07-04T06:22:02.916Z","pid":26515,"hostname":"linux","msg":"Start of node method click"}
+{"level":30,"time":"2025-07-04T06:22:02.917Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //app-general-section-1//input[@id=\"isChangeName\"] in page."}
+{"level":30,"time":"2025-07-04T06:22:03.094Z","pid":26515,"hostname":"linux","msg":"End of node method click"}
+{"level":30,"time":"2025-07-04T06:22:03.112Z","pid":26515,"hostname":"linux","msg":"Start of node method typeText"}
+{"level":30,"time":"2025-07-04T06:22:03.112Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //input[@formcontrolname=\"identifyId\"] in page."}
+{"level":30,"time":"2025-07-04T06:22:03.545Z","pid":26515,"hostname":"linux","msg":"End of node method typeText"}
+{"level":30,"time":"2025-07-04T06:22:03.561Z","pid":26515,"hostname":"linux","msg":"Start of node method click"}
+{"level":30,"time":"2025-07-04T06:22:03.562Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //input[@formcontrolname=\"identifyExpireDate\"] in page."}
+{"level":30,"time":"2025-07-04T06:22:03.853Z","pid":26515,"hostname":"linux","msg":"End of node method click"}
+{"level":30,"time":"2025-07-04T06:22:04.899Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:22:04.945Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:22:04.965Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:22:05.079Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:22:05.094Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:22:05.109Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:22:05.120Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:22:05.123Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:22:06.155Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:22:06.206Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:22:07.268Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:22:07.346Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:22:08.387Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:22:08.456Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:22:10.009Z","pid":26515,"hostname":"linux","msg":"Start of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:22:10.048Z","pid":26515,"hostname":"linux","msg":"End of node method evaluateJavascript"}
+{"level":30,"time":"2025-07-04T06:22:11.067Z","pid":26515,"hostname":"linux","msg":"Start of node method click"}
+{"level":30,"time":"2025-07-04T06:22:11.068Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //ion-datetime[@id=\"datetime2General\"]//ion-button[text()=\"ตกลง\"] in page."}
+{"level":30,"time":"2025-07-04T06:22:11.382Z","pid":26515,"hostname":"linux","msg":"End of node method click"}
+{"level":30,"time":"2025-07-04T06:22:11.398Z","pid":26515,"hostname":"linux","msg":"Start of node method click"}
+{"level":30,"time":"2025-07-04T06:22:11.398Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //ion-fab-button[contains(text(),\"ถัดไป\")] in page."}
+{"level":30,"time":"2025-07-04T06:22:11.958Z","pid":26515,"hostname":"linux","msg":"End of node method click"}
+{"level":30,"time":"2025-07-04T06:22:16.976Z","pid":26515,"hostname":"linux","msg":"Start of node method click"}
+{"level":30,"time":"2025-07-04T06:22:16.976Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //ion-fab-button[contains(text(),\"ถัดไป\")] in page."}
+{"level":30,"time":"2025-07-04T06:22:17.132Z","pid":26515,"hostname":"linux","msg":"End of node method click"}
+{"level":30,"time":"2025-07-04T06:22:17.161Z","pid":26515,"hostname":"linux","msg":"Start of node method click"}
+{"level":30,"time":"2025-07-04T06:22:17.161Z","pid":26515,"hostname":"linux","msg":"Strict mode is enabled, find Locator with //app-step-form-application-main//div[@id=\"application.medical.display\"]//button in page."}
+{"level":30,"time":"2025-07-04T06:22:27.219Z","pid":26515,"hostname":"linux","msg":"Removed page=b1109f0d-cfc2-47ab-8f48-fa809794b212 from context=3959e7ec-de19-4617-b8be-3c1f6c30632c page stack"}
+{"level":40,"time":"2025-07-04T06:22:27.224Z","pid":26515,"hostname":"linux","msg":"Supress locator.click: Target page, context or browser has been closed error"}
+{"level":30,"time":"2025-07-04T06:22:27.224Z","pid":26515,"hostname":"linux","msg":"End of node method click"}
+{"level":30,"time":"2025-07-04T06:22:27.307Z","pid":26515,"hostname":"linux","msg":"Start of node method takeScreenshot"}
+================= Original suppressed error =================
+Error: Tried to take screenshot, but no page was open.
+    at exists (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:9305:11)
+    at takeScreenshot (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:9349:3)
+    at PlaywrightServer.takeScreenshot (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11377:34)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+{"level":30,"time":"2025-07-04T06:22:27.309Z","pid":26515,"hostname":"linux","msg":"Error of node method  takeScreenshot"}
+{"level":30,"time":"2025-07-04T06:22:27.330Z","pid":26515,"hostname":"linux","msg":"Start of node method takeScreenshot"}
+================= Original suppressed error =================
+Error: Tried to take screenshot, but no page was open.
+    at exists (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:9305:11)
+    at takeScreenshot (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:9349:3)
+    at PlaywrightServer.takeScreenshot (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11377:34)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+{"level":30,"time":"2025-07-04T06:22:27.331Z","pid":26515,"hostname":"linux","msg":"Error of node method  takeScreenshot"}
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+================= Original suppressed error =================
+Error: No page open.
+    at PlaywrightServer.getActivePage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11368:24)
+    at PlaywrightServer.getPageSource (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11593:49)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+{"level":30,"time":"2025-07-04T06:22:28.392Z","pid":26515,"hostname":"linux","msg":"Start of node method takeScreenshot"}
+================= Original suppressed error =================
+Error: Tried to take screenshot, but no page was open.
+    at exists (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:9305:11)
+    at takeScreenshot (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:9349:3)
+    at PlaywrightServer.takeScreenshot (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11377:34)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+{"level":30,"time":"2025-07-04T06:22:28.392Z","pid":26515,"hostname":"linux","msg":"Error of node method  takeScreenshot"}
+{"level":30,"time":"2025-07-04T06:22:28.412Z","pid":26515,"hostname":"linux","msg":"Start of node method closeBrowser"}
+{"level":30,"time":"2025-07-04T06:22:28.627Z","pid":26515,"hostname":"linux","msg":"End of node method closeBrowser"}
+{"level":30,"time":"2025-07-04T06:22:28.633Z","pid":26515,"hostname":"linux","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-07-04T06:22:28.633Z","pid":26515,"hostname":"linux","msg":"End of node method getBrowserCatalog"}
+================= Original suppressed error =================
+Error: Browser has been closed.
+    at PlaywrightState.getActiveBrowser (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:10748:15)
+    at PlaywrightServer.getActiveBrowser (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11364:59)
+    at PlaywrightServer.setTimeout (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/index.js:11603:57)
+    at Object.onReceiveHalfClose (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1425:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:569:31)
+    at BaseServerInterceptingCall.handleEndEvent (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:609:14)
+    at ServerHttp2Stream.<anonymous> (/home/tluser/.local/lib/python3.8/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:376:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+{"level":30,"time":"2025-07-04T06:22:28.645Z","pid":26515,"hostname":"linux","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-07-04T06:22:28.645Z","pid":26515,"hostname":"linux","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-07-04T06:22:28.908Z","pid":26515,"hostname":"linux","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2025-07-04T06:22:28.908Z","pid":26515,"hostname":"linux","msg":"End of node method closeAllBrowsers"}
